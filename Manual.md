@@ -12,7 +12,7 @@ Argos starts by default in the Auto mode, where the hardware configuration such 
 2. click on "Hardware Settings" tab
 3. click the _* SETTINGS - Config file*_ button. It should turn yellow.
 4. Start the VI.
-  
+1. 
 The front Panel is in the form of tabs with the following panes:
 * Measurement
 * Keithley

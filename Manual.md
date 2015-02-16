@@ -6,8 +6,13 @@ Argos is deployed as a runtime version (.exe) in each of the systems in its late
 
 The graphs are not automatically displayed. The user selects the required graphs by clicking the corresponding green LEDs (detailed info in the Front Panel section).
 
-### 
-
+### Starting in **Manual** mode
+Argos starts by default in the Auto mode, where the hardware configuration such as Serial ports, temperature limit are set from the config file. However, for troubleshooting or other special purposes these settings can be entered manually in the VI by the user by following the below procedure : 
+1. STOP the VI
+2. click on "Hardware Settings" tab
+3. click the _* SETTINGS - Config file*_ button. It should turn yellow.
+4. Start the VI.
+  
 The front Panel is in the form of tabs with the following panes:
 * Measurement
 * Keithley

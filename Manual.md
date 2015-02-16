@@ -29,4 +29,10 @@ This is the most important tab in practice. Most of the process parameters are m
 * Q3: System Pressure monitor  
 * Q4: Process Pressure monitor (Baratron - High precision; limited range)
 
+![Measurement Tab](https://github.com/argoskrishna/Argos-Subversions-2/blob/master/Documentation/FP_Measurement.PNG)
 
+###Graphs
+Most of the graphs in Argos is multiplexed, i.e. more than one process variable can be plotted on the same graph (simultaneously). In order to select which graphs are to be displayed the **Green LEDs** (Indicator + Control) are used. Clicking on it toggles the state ON/OFF. 
+![Graph View Buttons](https://github.com/argoskrishna/Argos-Subversions-2/blob/master/Documentation/Radio_btns.PNG)
+
+ 

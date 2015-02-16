@@ -10,9 +10,10 @@ The graphs are not automatically displayed. The user selects the required graphs
 Argos starts by default in the Auto mode, where the hardware configuration such as Serial ports, temperature limit are set from the config file. However, for troubleshooting or other special purposes these settings can be entered manually in the VI by the user by following the below procedure : 
 * STOP the VI
 * click on "Hardware Settings" tab
-* Click the _ **SETTINGS - Config file** _ button. It should turn yellow.
+* Click the _**SETTINGS - Config file**_ button. It should turn yellow.
 * Start the VI.
 
+#Front Panel
 The front Panel is in the form of tabs with the following panes:
 * Measurement
 * Keithley
@@ -20,5 +21,12 @@ The front Panel is in the form of tabs with the following panes:
 * Troubleshoot
 * Hardware Settings
 * Impressum
+
+##Measurement
+This is the most important tab in practice. Most of the process parameters are monitored from this tab. The measurement tab can be visualized as 4 quadrants. 
+* Q1: Temperature monitor
+* Q2: Temperature Control/Logging
+* Q3: System Pressure monitor  
+* Q4: Process Pressure monitor (Baratron - High precision; limited range)
 
 

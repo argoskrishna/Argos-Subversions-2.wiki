@@ -42,9 +42,15 @@ The nomenclature of graphs is as follows:
 * VVP1   : Pressure behind the Turbopump of main chamber (and Manipulator)
 * VVP2   : Pressure behind the Turbopump of Loadlock
 * Manip  : Pressure in the manipulator cylinder
-
+* ---
 * Heater A  : Temperature of the heater (not sample holder) on side A
 * Heater B  : Temperature of the heater (not sample holder) on side B
 * Pyrometer : Temperature measured using the Pyrometer (minimum = 250°C)
-
+* ---
 * Baratron  : Pressure in the main chamber measured using an MKS Baratron.
+
+###Timing
+**Current time** displays the number of seconds lapsed from the start of the VI
+
+The VI is executed in the form of a pseudo-infinite loop, collecting data and plotting graphs in each iteration of the loop. **Loop Time** is the time taken by the VI per iteration of the loop. The typical values are around 0.500 to 1.2 s. Very long loop time (2 s) could be a sign of one of the hardware configured wrongly. (e.g : if PID is connected to COM 4 but in the config file if it is specified as COM 1, Argos repeatedly searches PID in COM 1, leading to large Loop time.) . Long loop time can also result from long running VIs (5+ days). So it is recommended to restart Argos around once a week.
+

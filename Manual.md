@@ -33,6 +33,18 @@ This is the most important tab in practice. Most of the process parameters are m
 
 ###Graphs
 Most of the graphs in Argos is multiplexed, i.e. more than one process variable can be plotted on the same graph (simultaneously). In order to select which graphs are to be displayed the **Green LEDs** (Indicator + Control) are used. Clicking on it toggles the state ON/OFF. 
+
 ![Graph View Buttons](https://github.com/argoskrishna/Argos-Subversions-2/blob/master/Documentation/Radio_btns.PNG)
 
- 
+The nomenclature of graphs is as follows:
+* Main   : Pressure in the main chamber
+* Ld Lock: Pressure in the Load Lock (only SPUTnik) 
+* VVP1   : Pressure behind the Turbopump of main chamber (and Manipulator)
+* VVP2   : Pressure behind the Turbopump of Loadlock
+* Manip  : Pressure in the manipulator cylinder
+
+* Heater A  : Temperature of the heater (not sample holder) on side A
+* Heater B  : Temperature of the heater (not sample holder) on side B
+* Pyrometer : Temperature measured using the Pyrometer (minimum = 250°C)
+
+* Baratron  : Pressure in the main chamber measured using an MKS Baratron.

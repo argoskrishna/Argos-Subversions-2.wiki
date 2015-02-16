@@ -50,7 +50,17 @@ The nomenclature of graphs is as follows:
 * Baratron  : Pressure in the main chamber measured using an MKS Baratron.
 
 ###Timing
+![Timing](https://github.com/argoskrishna/Argos-Subversions-2/blob/master/Documentation/Timing.PNG)
+
 **Current time** displays the number of seconds lapsed from the start of the VI
 
 The VI is executed in the form of a pseudo-infinite loop, collecting data and plotting graphs in each iteration of the loop. **Loop Time** is the time taken by the VI per iteration of the loop. The typical values are around 0.500 to 1.2 s. Very long loop time (2 s) could be a sign of one of the hardware configured wrongly. (e.g : if PID is connected to COM 4 but in the config file if it is specified as COM 1, Argos repeatedly searches PID in COM 1, leading to large Loop time.) . Long loop time can also result from long running VIs (5+ days). So it is recommended to restart Argos around once a week.
 
+**Write interval** is discussed in the next section.
+
+###Data Logging / Write to File
+Argos allows the user to log the data to a file for further data analytics in the future (apart from the Labview in-built data-export option). Logging can be started independent of when the VI was started and also multiple times if needed. (i.e the VI can be started in the beginning of the week and the File-logging can be done explicitly during the film growth or during experiments. During the other times, the system parameters can be monitored from the live graphs). 
+
+![log](https://github.com/argoskrishna/Argos-Subversions-2/blob/master/Documentation/save_data.PNG)
+
+To log the data to a file, type the User ID and Sample ID and then click the **Write** Button. Choose the name and location of the file and hit OK. To stop logging click on the **Write** button again. In order to log the data with longer intervals (e.g To log the data only every 10s in a long temperature process), type the interval in the **write Interval** control. It can be changed even during the logging. "Write interval" controls the minimum amount of time between two log entries.

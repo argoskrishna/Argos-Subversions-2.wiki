@@ -10,7 +10,7 @@ The graphs are not automatically displayed. The user selects the required graphs
 Argos starts by default in the Auto mode, where the hardware configuration such as Serial ports, temperature limit are set from the config file. However, for troubleshooting or other special purposes these settings can be entered manually in the VI by the user by following the below procedure : 
 * STOP the VI
 * click on "Hardware Settings" tab
-* Click the _** SETTINGS - Config file**_ button. It should turn yellow.
+* Click the _ **SETTINGS - Config file** _ button. It should turn yellow.
 * Start the VI.
 
 The front Panel is in the form of tabs with the following panes:

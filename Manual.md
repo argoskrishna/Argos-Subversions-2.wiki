@@ -69,10 +69,13 @@ To log the data to a file, type the User ID and Sample ID and then click the **W
 Two Omega PID controllers can be controlled in parallel by Argos. It provides the following features:
 * **Set the Set-point** : Enter the required set-point (in °C) in the _Numeric control_ and click _Set Setpoint_ button.
 * **Standby** : Puts the controller in STANDBY* mode. 
-* **Reset Stop** : Sets the set-point to 0°C and performs a RESET* in the controller. *(Refer PID manual)
+* **Reset Stop** : Sets the set-point to 0°C and performs a RESET* in the controller. 
 * **Sleep Timer** : Enter the time (in s) and click the button. After the specified time, a _Reset STOP_ is performed. This can be used to anneal the sample for a specific time.
 * **Ramp** : **CAUTION (READ BELOW)**It is used to slowly increase the temperature in a controlled slope. e.g, Enter 500°C in the setpoint and 10 (min) in Ramp and click the _Ramp_ button. The temperature rises gradually in a constant rate such that in 10 minutes 500°C is achieved. 
 
 The P,I,D values and the other hardware configuration is entered in the **Hardware Settings** tab (discussed later).
 
 **CAUTION :** In Ramp function the temperature does not stop increasing after the set-point (e.g 500°C) is reached, instead it keeps increasing at the same rate (until it reaches the current limit and probably melts the sample). So use this function with strict caution and stop the Ramp manually after the set-point is reached.
+
+*(Refer PID manual)
+

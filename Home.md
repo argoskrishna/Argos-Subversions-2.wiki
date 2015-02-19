@@ -21,3 +21,12 @@ Monitor/Control Keithley Source meter (optimised for in-situ Resistivity measure
 Monitor and log two Multimeter inputs (VC840)
 Monitor Pyrometer(Impac 140) and change the Emissivity during run-time.
 All Device communication is through the serial Port.
+
+#Front Panel
+The front Panel is in the form of tabs with the following panes:
+* Measurement
+* Keithley
+* Multimeter
+* Troubleshoot
+* Hardware Settings
+* Impressum

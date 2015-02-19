@@ -1,13 +1,4 @@
-#Front Panel
-The front Panel is in the form of tabs with the following panes:
-* Measurement
-* Keithley
-* Multimeter
-* Troubleshoot
-* Hardware Settings
-* Impressum
-
-##Measurement
+#Measurement
 This is the most important tab in practice. Most of the process parameters are monitored from this tab. The measurement tab can be visualized as 4 quadrants. 
 * Q1: Temperature monitor
 * Q2: Temperature Control/Logging
